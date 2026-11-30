@@ -1,157 +1,157 @@
 {
- "updatedAt": "2026-11-29 22:39:35 CST",
+ "updatedAt": "2026-11-30 22:37:03 CST",
  "items": [
   {
    "bot": "珠海学院",
    "key": "珠海学院:SIS 登录失效已暂停抓取，需主人回复「SIS 好了」后恢复",
    "text": "SIS 登录失效已暂停抓取，需主人回复「SIS 好了」后恢复",
    "since": "2026-09-23",
-   "days": 68,
-   "lastSeen": "2026-11-29"
+   "days": 69,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "珠海学院",
    "key": "珠海学院:学生 Gmail 在 bot 浏览器已登出，需主人重新登录",
    "text": "学生 Gmail 今早确认登录的不是学生账号，早晚同步均跳过，需主人登录学生账号",
    "since": "2026-10-05",
-   "days": 56,
-   "lastSeen": "2026-11-29"
+   "days": 57,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "珠海学院",
    "key": "珠海学院:学校 Outlook / Moodle 的 Microsoft 登录已失效，需重新登录",
    "text": "今日早晚学校 Outlook 与 Moodle 的 Microsoft 登录仍失效，需在珠海学院对话里重新登录学校账号后才能继续同步",
    "since": "2026-11-16",
-   "days": 14,
-   "lastSeen": "2026-11-29"
+   "days": 15,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "新港人",
    "key": "新港人:知乎禁言约7天（推断10/02前后解除），2答+1专栏草稿未发；等主人回复「知乎恢复」",
    "text": "知乎熔断仍开、今日跳过发布；等主人回复「知乎恢复」并核验可发后再开",
    "since": "2026-09-26",
-   "days": 65,
-   "lastSeen": "2026-11-29"
+   "days": 66,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "新港人",
    "key": "新港人:YouTube 书单上传卡住：Studio 已登录但 DevTools WebSocket 403，任务标 blocked",
    "text": "YouTube 书单上传卡住：Studio 已登录但 DevTools WebSocket 403，任务标 blocked（需在 Mac 上修好调试端口或换上传方式后回「修好了」）",
    "since": "2026-09-23",
-   "days": 68,
-   "lastSeen": "2026-11-29"
+   "days": 69,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "新港人",
    "key": "新港人:小红书每日发布例行仍为停用",
    "text": "小红书每日发布例行仍为停用",
    "since": "2026-09-23",
-   "days": 68,
-   "lastSeen": "2026-11-29"
+   "days": 69,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "Hermes",
    "key": "Hermes:JobsDB Cloudflare 已升级为首页和详情页也被拦截",
-   "text": "JobsDB 搜索 API 仍 403（47 词全失败，库内 last_seen 仍停在 11/13）；今日简报已出并改用外部抓取做 HTML 核活与抽查，服务器直开详情亦已 403。完整增量抓取仍待主人处理拦截。今日状态行「需主人处理：无」，不重复催办",
+   "text": "JobsDB 搜索 API 仍 403（47 词全失败，库内 last_seen 仍停在 11/13）；今日简报已出，劳工处晨跑令牌部分失效后已于 09:25–09:28 重试恢复，并改用外部抓取做 HTML 核活与抽查，服务器直开详情亦已 403。完整增量抓取仍待主人处理拦截。今日状态行「需主人处理：无」，不重复催办",
    "since": "2026-11-15",
-   "days": 15,
-   "lastSeen": "2026-11-29"
+   "days": 16,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "境外医疗",
    "key": "境外医疗:每月事实数据保鲜今日未见落盘",
    "text": "每月 1 日的事实数据保鲜例行 11/1 未见产出，至今日仍未确认是否已跑或并入双周复查",
    "since": "2026-11-01",
-   "days": 29,
-   "lastSeen": "2026-11-29"
+   "days": 30,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "境外医疗",
    "key": "境外医疗:GSC 自11/12起曝光骤降，Bing 尚未确认接通，需站长排查",
-   "text": "对标确认 GSC（cnatrip.com）自 11/12 起曝光骤降仍在：final 已至 11/26（11/22–11/26 与 all 相同；11/25 为点击 0 / 曝光 3，11/26 为 0/13）；11/27 all 为 0/7（较 11/28 快照 0/3 有补入，final 尚无此日）；11/28 暂定 0/12（final 尚无此日）。窗口内无 11/29 列，不记为 0。sitemap 显示 submitted=25,411、indexed=0，最近下载仍为 11/07。今日抽查：大足英页已编入索引但最后抓取仍为 11/3（早于 11/25 部署）；上博英页对 Google 为 unknown、无最后抓取；熊猫基地英页已于 11/28 09:23 被重抓（晚于 11/25 部署），Inspection 为「已抓取、尚未编入索引」。Bing 尚未确认接通。需站长排查，本代理不会提交或重送 sitemap",
+   "text": "对标确认 GSC（cnatrip.com）自 11/12 起曝光骤降仍在：final 已至 11/27（11/23–11/27 与 all 相同；11/25 为点击 0 / 曝光 3，11/26 为 0/13，11/27 为 0/7）；11/28 all 为 0/20（较 11/29 快照 0/12 有补入，final 尚无此日）；11/29 暂定 0/2（final 尚无此日）。窗口内无 11/30 列，不记为 0。sitemap 显示 submitted=25,411、indexed=0，最近下载仍为 11/07。今日抽查：熊猫基地英页仍为「已抓取、尚未编入索引」，最后抓取仍为 11/28 09:23（晚于 11/25 部署）；慕田峪英页对 Google 为 unknown、无最后抓取；故宫英页已编入索引但最后抓取仍为 11/3（早于 11/25 部署）。Bing 尚未确认接通。需站长排查，本代理不会提交或重送 sitemap",
    "since": "2026-11-23",
-   "days": 7,
-   "lastSeen": "2026-11-29"
+   "days": 8,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/06 重复推文待主人删除",
    "text": "X 上 10/06 有 1 条重复推文仍未删除，等主人决定是否删掉",
    "since": "2026-10-06",
-   "days": 55,
-   "lastSeen": "2026-11-29"
+   "days": 56,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/22 重复推文待主人删除",
    "text": "X 上 10/22 post2（enamel 杯）误发重复 1 条，等主人确认是否删除",
    "since": "2026-10-22",
-   "days": 39,
-   "lastSeen": "2026-11-29"
+   "days": 40,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/24 重复推文待主人删除",
    "text": "X 上 10/24 post1 因点击延迟被发了两次，重复 1 条等主人确认是否删除",
    "since": "2026-10-24",
-   "days": 37,
-   "lastSeen": "2026-11-29"
+   "days": 38,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/30 重复推文待主人删除",
    "text": "X 上 10/30 post1 首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
    "since": "2026-10-30",
-   "days": 31,
-   "lastSeen": "2026-11-29"
+   "days": 32,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/03 重复推文待主人删除",
    "text": "X 上 11/03 post1（皮革营火手套）首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
    "since": "2026-11-03",
-   "days": 27,
-   "lastSeen": "2026-11-29"
+   "days": 28,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/05 重复推文待主人删除",
    "text": "X 上 11/05 post4（法压壶教程）因 FB 例行抢占标签页被重复发出 1 条，等主人确认是否删除",
    "since": "2026-11-05",
-   "days": 25,
-   "lastSeen": "2026-11-29"
+   "days": 26,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/09 重复/残缺推文待主人删除",
    "text": "X 上 11/09 因草稿粘滞和延迟可见，误留 4 条（2 条重复 + 2 条残缺），等主人确认是否删除",
    "since": "2026-11-09",
-   "days": 21,
-   "lastSeen": "2026-11-29"
+   "days": 22,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:X Cloudflare 安全验证阻断后续发帖",
-   "text": "X 例行仍暂停，今日未重试；连续第 17 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
+   "text": "X 例行仍暂停，今日未重试；连续第 18 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
    "since": "2026-11-13",
-   "days": 17,
-   "lastSeen": "2026-11-29"
+   "days": 18,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:Pinterest 在售商品队列已空，需补生成图钉",
    "text": "Pinterest 在库商品队列仍空（11/14 发完后，盒内 320 条均已在 published_handles；今日日更已跑，目标 10 / 实发 0 / 队列不足）。需主人确认按在售商品生成至少 30 条 product:<handle>:pin<n> 图钉；不要跑 Mac 上的 pinterest_queue_publish.py",
    "since": "2026-11-16",
-   "days": 14,
-   "lastSeen": "2026-11-29"
+   "days": 15,
+   "lastSeen": "2026-11-30"
   },
   {
    "bot": "shopify",
    "key": "shopify:Facebook 登录墙阻断发帖",
-   "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起连续第 13 天，daily_target 已降至 1。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
+   "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起连续第 14 天，daily_target 已降至 1。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
    "since": "2026-11-17",
-   "days": 13,
-   "lastSeen": "2026-11-29"
+   "days": 14,
+   "lastSeen": "2026-11-30"
   }
  ]
 }
