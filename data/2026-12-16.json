@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16 22:39:04 CST",
+ "timezone": "Asia/Shanghai",
+ "schemaVersion": 2,
+ "bots": [
+  {
+   "id": "zhuhai",
+   "name": "珠海学院",
+   "status": "部分失败",
+   "lastActive": "2026-12-16 21:22:38 CST",
+   "highlights": [
+    "早报（08:16 已送达）+ 午间轮（12:14，静默）+ 晚报（21:22 已送达）已出；Outlook / Moodle 仍 Microsoft login_needed，Timeline 未能刷新",
+    "未交仍 6，全部已逾期（沿用 11/16 07:16 Timeline，状态未核）：畢業設計進度表 #04 已于 12/14 00:00 截止，仍显示未交（已逾期约 69.4h）；任务分工表约 65.9 天、中期报告评分表下午班约 39.9 天、#03 约 16.9 天、Final Project PPT 约 13.9 天、A03 约 7.9 天",
+    "今天 12/16 周三为期末考试周（12/10–12/19）；春季学期缴费注册今天 12/16 截止（是否已完成未能核实）。SIS 仍暂停；学生 Gmail 仍不是学生账号"
+   ],
+   "links": [],
+   "blockers": [
+    {
+     "key": "珠海学院:SIS 登录失效已暂停抓取，需主人回复「SIS 好了」后恢复",
+     "text": "SIS 仍暂停（主人未回复「SIS 好了」），早晚同步均未打开 SIS；早报状态行再次列入需主人处理",
+     "since": "2026-09-23",
+     "days": 85
+    },
+    {
+     "key": "珠海学院:学生 Gmail 在 bot 浏览器已登出，需主人重新登录",
+     "text": "学生 Gmail 盒内浏览器登录的仍不是学生账号，早晚同步均跳过，需主人登录学生账号",
+     "since": "2026-10-05",
+     "days": 73
+    },
+    {
+     "key": "珠海学院:学校 Outlook / Moodle 的 Microsoft 登录已失效，需重新登录",
+     "text": "今日早报（08:16 已送达）、午间轮（12:14，静默）、晚报（21:22 已送达）学校 Outlook 与 Moodle 的 Microsoft 登录仍失效，Timeline 未能刷新；需在珠海学院对话里重新登录学校账号后才能继续同步",
+     "since": "2026-11-16",
+     "days": 31
+    }
+   ],
+   "formatOk": true,
+   "statusLine": "状态：部分失败 ｜ 产出：晚报；Outlook/Moodle login_needed，Timeline 今晚未能刷新（沿用 11/16 07:16 快照，未交仍 6，全部已逾期；#04 已逾期约 69.4h，已逾期不另推 🔴）；面板 data.json 未变（远端仍 11/16 12:31） ｜ 需主人处理：在本对话重新登录学校 Microsoft（Outlook / Moodle SSO）",
+   "rulesPath": "/home/box/msaai/RULES.md",
+   "rulesUpdated": "2026-10-03"
+  },
+  {
+   "id": "xingangren",
+   "name": "新港人",
+   "status": "部分失败",
+   "lastActive": "2026-12-16 08:56:22 CST",
+   "highlights": [
+    "每日内容流程已跑（周三，知识库提交 HEAD f421943 08:56）：雷达 0 张新卡",
+    "新稿 2：school-malvern-college-pre-school-guide、school-zebedee-international-preschool-guide（validate PASS）；翻新 1：top-international-primary-schools-2026（--refresh PASS）",
+    "服务器收稿与信号生成自 12/12 起停摆 5 天，drafts/ 积压 15 篇待收稿（10 新稿 + 5 翻新）；xingangren.com 今日仍返回 522。知乎熔断、小红书暂停、YouTube 书单仍 blocked"
+   ],
+   "links": [],
+   "blockers": [
+    {
+     "key": "新港人:知乎禁言约7天（推断10/02前后解除），2答+1专栏草稿未发；等主人回复「知乎恢复」",
+     "text": "知乎熔断仍开、今日跳过全部知乎动作；等主人回复「知乎恢复」并核验可发后再开",
+     "since": "2026-09-26",
+     "days": 82
+    },
+    {
+     "key": "新港人:YouTube 书单上传卡住：Studio 已登录但 DevTools WebSocket 403，任务标 blocked",
+     "text": "YouTube 书单上传仍 blocked：Studio CDP :9231 WebSocket 403，今日不重试（需主人在本机为 Chrome CDP 重开 remote-allow-origins 或换上传方式后回「修好了」）",
+     "since": "2026-09-23",
+     "days": 85
+    },
+    {
+     "key": "新港人:小红书每日发布例行仍为停用",
+     "text": "小红书每日发布例行仍为停用",
+     "since": "2026-09-23",
+     "days": 85
+    },
+    {
+     "key": "新港人:服务器收稿与信号生成停摆，xingangren.com 返回 522",
+     "text": "服务器收稿与 growth_signals 自 12/12 起未运行，至 12/16 已连续 5 天；仓库最后一次 intake 为 12/11 02:00，drafts/ 积压 15 篇待收稿（10 新稿 + 5 翻新）；xingangren.com 今日 08:46 仍返回 522，22:4x 复查仍为 522。需主人检查站点/服务器是否宕机",
+     "since": "2026-12-12",
+     "days": 5
+    }
+   ],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": "/workspace/xingangren-kb/AGENTS.md",
+   "rulesUpdated": "2026-10-24"
+  },
+  {
+   "id": "shengcai",
+   "name": "生财有术",
+   "status": "漏跑",
+   "lastActive": "2026-12-09 09:28:10 CST",
+   "highlights": [
+    "面板例行配置中「生财多板块日报」（每天 9:21）为未暂停，但今日 /workspace/shengcai 无新产出，无 12/16 日报落盘（最后一份 12/9）",
+    "此前记录称该例行已暂停（scys-mcp 连续未授权），但配置未同步；12/9 晚询问是否改为暂停，未见回复",
+    "生财 MCP（scys-mcp）仍 needsAuth、工具数为 0；未授权问题仍在「需要我处理」"
+   ],
+   "links": [],
+   "blockers": [
+    {
+     "key": "生财有术:生财 MCP（scys-mcp）未授权，日报五个板块未能拉取",
+     "text": "生财 MCP（scys-mcp）仍 needsAuth、工具数为 0（12/8 起未授权）；今日无 12/16 日报落盘，最后一份为 12/9。需主人重新授权 scys-mcp，连上后回「已重连」，bot 恢复例行并补拉窗口",
+     "since": "2026-12-08",
+     "days": 9
+    }
+   ],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": "/workspace/shengcai/RULES.md",
+   "rulesUpdated": "2026-11-09"
+  },
+  {
+   "id": "hermes",
+   "name": "Hermes",
+   "status": "部分失败",
+   "lastActive": "2026-12-16 09:35:00 CST",
+   "highlights": [
+    "香港职位每日简报今日已跑，简报落盘 /workspace/hkjobs/2026-12-16.md（cron 草稿 09:08，Hermes 核活与 enrich 09:35）；无实质变化，按规则不另发聊天简报",
+    "本次新进库 4（Animoca Brands AI Product Manager、Founding AI Engineer、数据分析工程，保良局田家炳小學 學校助理（人工智能），均旁观）；近 7 天新发布 8；全库 5392。待投 12 不变，新过期 0，新入待投 0；永隆 VP 95935761、Global Executive 95943881 已 28 天，接近 30 天展示窗",
+    "JobsDB 搜索 API 仍 403；劳工处、web3.career 正常"
+   ],
+   "links": [],
+   "blockers": [
+    {
+     "key": "Hermes:JobsDB Cloudflare 已升级为首页和详情页也被拦截",
+     "text": "今日 12/16 简报已落盘（/workspace/hkjobs/2026-12-16.md，Hermes 核活与 enrich 09:35）：JobsDB 搜索 API 仍 403（47 次），今日 jobsdb last_seen=0，库内 JobsDB last_seen 最大仍为 2026-11-13；劳工处、web3.career 正常。简报称此为已知卡点，不重试、不重复催办",
+     "since": "2026-11-15",
+     "days": 32
+    }
+   ],
+   "formatOk": true,
+   "statusLine": "状态：部分失败 ｜ 产出：2026-12-16 简报（md + 待投 12，新入 0，过期新增 0）｜ 需主人处理：无",
+   "rulesPath": null,
+   "rulesUpdated": null
+  },
+  {
+   "id": "haiwai",
+   "name": "境外医疗",
+   "status": "部分失败",
+   "lastActive": "2026-12-16 09:11:00 CST",
+   "highlights": [
+    "今日周三（工作日）：对标号每日复查 08:47 抓取文件 profile_ok=false、embed_ok=false，未读到对标号粉丝/点赞/视频数",
+    "日检已落盘 cnatrip-seo/reports/2026-12-16-daily.md（查核 09:06–09:12）：健康抽查通过；事实异常——北京欢乐谷英文页门票写「From ¥119」、开放写夏秋时段，官方全价票 ¥299 起、2026 年 12 月平日 10:00–17:30 / 周六日 10:00–19:30；12/14 朱家角、12/12 南京路修正仍未上线，三峡大坝仍写 8:00—17:00",
+    "GSC 曝光仍低 / Bing 未接通续期；每周、双周、月度例行今日无排程"
+   ],
+   "links": [],
+   "blockers": [
+    {
+     "key": "境外医疗:GSC 自11/12起曝光骤降，Bing 尚未确认接通，需站长排查",
+     "text": "今日日检（09:06–09:12）确认 GSC（sc-domain:cnatrip.com）曝光仍低：all 12/09 1/6，12/10 0/1，12/11 0/0，12/12 0/5，12/13 0/3，12/14 0/2，12/15 0/1；final 至 12/13。sitemap index submitted=19,859、indexed=0，最近下载 12/11 15:23。URL Inspection 三页与 12/15 相同。Bing 仍未确认接通",
+     "since": "2026-11-23",
+     "days": 24
+    }
+   ],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": "/home/box/agent-data/agents/41ba2cff-0f69-485f-9ac1-63bf00d8fc1a/RULES.md",
+   "rulesUpdated": "2026-10-25"
+  },
+  {
+   "id": "robinhood",
+   "name": "Robin Hood",
+   "status": "空闲",
+   "lastActive": "2026-09-22 17:53:10 CST",
+   "highlights": [
+    "例行已暂停；今日本机无新产出"
+   ],
+   "links": [],
+   "blockers": [],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": "/home/box/sand-data/agents/e21a0330-dace-4627-b969-cf28138beab6/rhc/RULES.md",
+   "rulesUpdated": "2026-10-03"
+  },
+  {
+   "id": "shopify",
+   "name": "shopify",
+   "status": "部分失败",
+   "lastActive": "2026-12-16 10:45:22 CST",
+   "highlights": [
+    "ChatGPT GEO evolve 今日已跑（约 09:24）：品类题 9/14（较 12/15 的 8/14 多 1；Q04、Q07 回到前 5，Q02 跌出），在售商品页命中 2；本次未发布修改，因 12/15 的已下架链接修正被 manus 回滚，等主人决定",
+    "多语言 SEO 日检有落盘（ridgebrew_i18n_20261216，10:45）：待翻开放仍 126；抽检中 ja/pages/percolators 的 title 仍是翻译工具的英文回复「I can help with that translation…」，de/es/fr/it/ja 首页 title 仍为英文；IndexNow 200（de/ja 渗滤壶 Journal 2 个 URL）",
+    "Pinterest 日更（每天 10:00，未暂停）今日本机未见落盘或运行记录，无法确认是否跑过；在库商品队列此前已空。Bing 周报与 Pinterest 周报为周一任务，今日无排程；Facebook、X 例行仍暂停"
+   ],
+   "links": [],
+   "blockers": [
+    {
+     "key": "shopify:X 10/06 重复推文待主人删除",
+     "text": "X 上 10/06 有 1 条重复推文仍未删除，等主人决定是否删掉",
+     "since": "2026-10-06",
+     "days": 72
+    },
+    {
+     "key": "shopify:X 10/22 重复推文待主人删除",
+     "text": "X 上 10/22 post2（enamel 杯）误发重复 1 条，等主人确认是否删除",
+     "since": "2026-10-22",
+     "days": 56
+    },
+    {
+     "key": "shopify:X 10/24 重复推文待主人删除",
+     "text": "X 上 10/24 post1 因点击延迟被发了两次，重复 1 条等主人确认是否删除",
+     "since": "2026-10-24",
+     "days": 54
+    },
+    {
+     "key": "shopify:X 10/30 重复推文待主人删除",
+     "text": "X 上 10/30 post1 首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
+     "since": "2026-10-30",
+     "days": 48
+    },
+    {
+     "key": "shopify:X 11/03 重复推文待主人删除",
+     "text": "X 上 11/03 post1（皮革营火手套）首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
+     "since": "2026-11-03",
+     "days": 44
+    },
+    {
+     "key": "shopify:X 11/05 重复推文待主人删除",
+     "text": "X 上 11/05 post4（法压壶教程）因 FB 例行抢占标签页被重复发出 1 条，等主人确认是否删除",
+     "since": "2026-11-05",
+     "days": 42
+    },
+    {
+     "key": "shopify:X 11/09 重复/残缺推文待主人删除",
+     "text": "X 上 11/09 因草稿粘滞和延迟可见，误留 4 条（2 条重复 + 2 条残缺），等主人确认是否删除",
+     "since": "2026-11-09",
+     "days": 38
+    },
+    {
+     "key": "shopify:X Cloudflare 安全验证阻断后续发帖",
+     "text": "X 例行仍暂停，今日未重试；自 11/13 起第 34 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
+     "since": "2026-11-13",
+     "days": 34
+    },
+    {
+     "key": "shopify:Pinterest 在售商品队列已空，需补生成图钉",
+     "text": "Pinterest 在库商品队列此前已空（11/14 发完后，盒内 320 条均已在 published_handles）；今日未见 Pinterest 日更落盘或运行记录，无法确认今日是否跑过。需主人确认按在售商品生成至少 30 条 product:<handle>:pin<n> 图钉；不要跑 Mac 上的 pinterest_queue_publish.py",
+     "since": "2026-11-16",
+     "days": 31
+    },
+    {
+     "key": "shopify:Facebook 登录墙阻断发帖",
+     "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起第 30 天。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
+     "since": "2026-11-17",
+     "days": 30
+    },
+    {
+     "key": "shopify:Bing Webmaster 周报登录墙，盒内会话已登出，需重新登录",
+     "text": "Bing Webmaster 周报为周一任务，今日周三无排程；12/14 周一再次落到登录墙未采集，尚无重新登录的记录。需主人在 box 浏览器登录 Bing Webmaster（管理 ridgebrew.com 的那个 Google 账号）后再说可以重试",
+     "since": "2026-12-07",
+     "days": 10
+    },
+    {
+     "key": "shopify:GEO 已下架链接修正被 manus 回滚，需决定是否让 manus 停止写入",
+     "text": "GEO evolve 今日（约 09:24）未发布修改：12/15 对 camping-coffee-gift-sets-2026 等 4 篇 Journal 的「Gear mentioned」已下架链接修正，于 12/15 16:57–16:58 被 Shopify 应用 manus 回滚；再修同一区块会被再次覆盖。需主人决定是否让 manus 停止往「Gear mentioned」写入已下架商品，或由本循环继续反复修",
+     "since": "2026-12-16",
+     "days": 1
+    }
+   ],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": "/workspace/ridgebrew/RULES.md",
+   "rulesUpdated": "2026-11-06"
+  },
+  {
+   "id": "guji",
+   "name": "古籍",
+   "status": "空闲",
+   "lastActive": "2026-09-16 21:29:50 CST",
+   "highlights": [
+    "无例行；今日本机无新产出"
+   ],
+   "links": [],
+   "blockers": [],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": "/home/box/sand-data/knowledge/daizhigev20/RULES.md",
+   "rulesUpdated": "2026-10-03"
+  },
+  {
+   "id": "test",
+   "name": "Test",
+   "status": "空闲",
+   "lastActive": "2026-10-05 00:10:00 CST",
+   "highlights": [
+    "无例行；今日本机无新产出"
+   ],
+   "links": [],
+   "blockers": [],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": null,
+   "rulesUpdated": null
+  },
+  {
+   "id": "chat",
+   "name": "chat",
+   "status": "正常",
+   "lastActive": "2026-12-16 22:39:04 CST",
+   "highlights": [
+    "已刷新总控面板；跨天待办 21 项续期，新增 1 项，解除 0 项，合计 22 项",
+    "新增待办：shopify GEO 的已下架链接修正被 manus 回滚，需主人决定处理方式",
+    "珠海学院晚报状态行部分失败，学校 Microsoft 登录仍失效，#04 已逾期约 69h，春季缴费注册今天 12/16 截止；新港人内容完成（2 新 + 1 翻新）但收稿停摆 5 天、站点仍 522；生财仍漏跑（scys-mcp 未授权）；Hermes 简报状态行部分失败（JobsDB 仍 403）；境外医疗对标号复查抓取失败、日检发现北京欢乐谷门票与开放时间错误；shopify GEO 9/14、Pinterest 日更今日未见记录。其他 Bot 会话本轮无法直接读取，卡片依据本机落盘"
+   ],
+   "links": [
+    "https://lorenzopapa2.github.io/orbit-ledger-x7/"
+   ],
+   "blockers": [],
+   "formatOk": false,
+   "statusLine": "",
+   "rulesPath": null,
+   "rulesUpdated": null
+  }
+ ]
+}
