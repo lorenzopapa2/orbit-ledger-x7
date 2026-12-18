@@ -1,181 +1,181 @@
 {
- "updatedAt": "2026-12-17 22:38:39 CST",
+ "updatedAt": "2026-12-18 22:37:24 CST",
  "items": [
   {
    "bot": "珠海学院",
    "key": "珠海学院:SIS 登录失效已暂停抓取，需主人回复「SIS 好了」后恢复",
-   "text": "SIS 仍暂停（主人未回复「SIS 好了」），早中晚同步均未打开 SIS；早报状态行再次列入需主人处理",
+   "text": "SIS 仍暂停（主人未回复「SIS 好了」），今日早中晚同步均未打开 SIS；早报状态行再次列入需主人处理",
    "since": "2026-09-23",
-   "days": 86,
-   "lastSeen": "2026-12-17"
+   "days": 87,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "珠海学院",
    "key": "珠海学院:学生 Gmail 在 bot 浏览器已登出，需主人重新登录",
-   "text": "学生 Gmail 盒内浏览器登录的仍不是学生账号，同步均跳过，需主人登录学生账号",
+   "text": "学生 Gmail 盒内浏览器登录的仍不是学生账号，今日同步均跳过，需主人登录学生账号",
    "since": "2026-10-05",
-   "days": 74,
-   "lastSeen": "2026-12-17"
+   "days": 75,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "珠海学院",
    "key": "珠海学院:学校 Outlook / Moodle 的 Microsoft 登录已失效，需重新登录",
-   "text": "今日早报（08:25 已送达）、午间轮（12:17，静默）、晚报（21:15 已送达）学校 Outlook 与 Moodle 的 Microsoft 登录仍失效，Timeline 未能刷新；需在珠海学院对话里重新登录学校账号后才能继续同步",
+   "text": "今日早报（08:19 已送达）、午间轮（约 12:18–12:20，静默）、晚报（21:21 已送达）学校 Outlook 与 Moodle 的 Microsoft 登录仍失效，Timeline 未能刷新；需在珠海学院对话里重新登录学校账号后才能继续同步",
    "since": "2026-11-16",
-   "days": 32,
-   "lastSeen": "2026-12-17"
+   "days": 33,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "新港人",
    "key": "新港人:知乎禁言约7天（推断10/02前后解除），2答+1专栏草稿未发；等主人回复「知乎恢复」",
-   "text": "知乎熔断／暂停仍在，今日记录仍写知乎熔断暂停中；等主人回复「知乎恢复」并核验可发后再开",
+   "text": "知乎熔断／暂停仍在，今日记录仍写知乎熔断暂停中、未做任何知乎动作；等主人回复「知乎恢复」并核验可发后再开",
    "since": "2026-09-26",
-   "days": 83,
-   "lastSeen": "2026-12-17"
+   "days": 84,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "新港人",
    "key": "新港人:YouTube 书单上传卡住：Studio 已登录但 DevTools WebSocket 403，任务标 blocked",
    "text": "YouTube 书单上传仍 blocked，今日不重试（需主人在本机为 Chrome CDP :9231 重开 remote-allow-origins，或改用可桌面操控 Studio 的方式上传书单）",
    "since": "2026-09-23",
-   "days": 86,
-   "lastSeen": "2026-12-17"
+   "days": 87,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "新港人",
    "key": "新港人:小红书每日发布例行仍为停用",
-   "text": "小红书每日发布例行仍为停用（今日记录：小红书继续暂停）",
+   "text": "小红书每日发布例行仍为停用（今日记录：小红书暂停）",
    "since": "2026-09-23",
-   "days": 86,
-   "lastSeen": "2026-12-17"
+   "days": 87,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "Hermes",
    "key": "Hermes:JobsDB Cloudflare 已升级为首页和详情页也被拦截",
-   "text": "今日 12/17 简报已落盘（/workspace/hkjobs-1217/2026-12-17.md，Hermes 核活与 enrich 09:40）：JobsDB 搜索 API 仍 403（47 次），今日 jobsdb last_seen=0，库内 JobsDB last_seen 最大仍为 2026-11-13；劳工处、web3.career 正常。简报称此为已知卡点，不重试、不重复催办",
+   "text": "今日 12/18 简报已落盘（/workspace/hkjobs-1218/2026-12-18.md，Hermes 核活与 enrich 09:35）：JobsDB 搜索 API 仍 403（47 次），今日 jobsdb last_seen=0，库内 JobsDB last_seen 最大仍为 2026-11-13；劳工处、web3.career 正常。简报称此为已知卡点，不重试、不重复催办",
    "since": "2026-11-15",
-   "days": 33,
-   "lastSeen": "2026-12-17"
+   "days": 34,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "境外医疗",
    "key": "境外医疗:GSC 自11/12起曝光骤降，Bing 尚未确认接通，需站长排查",
-   "text": "今日日检（09:08–09:12）确认 GSC（sc-domain:cnatrip.com）曝光仍低：all 12/10 0/1，12/11 0/0，12/12 0/5，12/13 0/3，12/14 0/2，12/15 0/1，12/16 0/2；final 至 12/14。sitemap index submitted=19,859、indexed=0，最近下载 12/11 15:23。URL Inspection 与此前相同。Bing 仍未确认接通",
+   "text": "今日日检（09:11）确认 GSC（sc-domain:cnatrip.com）曝光仍低：12/11 0/0，12/12 5曝/0点，12/13 3/0，12/14 2/0，12/15 1/0，12/16 5/0，12/17 未回传非 0；URL Inspection 抽查 3 页均未见 11/25 部署后重抓。Bing 仍未确认接通",
    "since": "2026-11-23",
-   "days": 25,
-   "lastSeen": "2026-12-17"
+   "days": 26,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/06 重复推文待主人删除",
    "text": "X 上 10/06 有 1 条重复推文仍未删除，等主人决定是否删掉",
    "since": "2026-10-06",
-   "days": 73,
-   "lastSeen": "2026-12-17"
+   "days": 74,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/22 重复推文待主人删除",
    "text": "X 上 10/22 post2（enamel 杯）误发重复 1 条，等主人确认是否删除",
    "since": "2026-10-22",
-   "days": 57,
-   "lastSeen": "2026-12-17"
+   "days": 58,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/24 重复推文待主人删除",
    "text": "X 上 10/24 post1 因点击延迟被发了两次，重复 1 条等主人确认是否删除",
    "since": "2026-10-24",
-   "days": 55,
-   "lastSeen": "2026-12-17"
+   "days": 56,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/30 重复推文待主人删除",
    "text": "X 上 10/30 post1 首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
    "since": "2026-10-30",
-   "days": 49,
-   "lastSeen": "2026-12-17"
+   "days": 50,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/03 重复推文待主人删除",
    "text": "X 上 11/03 post1（皮革营火手套）首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
    "since": "2026-11-03",
-   "days": 45,
-   "lastSeen": "2026-12-17"
+   "days": 46,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/05 重复推文待主人删除",
    "text": "X 上 11/05 post4（法压壶教程）因 FB 例行抢占标签页被重复发出 1 条，等主人确认是否删除",
    "since": "2026-11-05",
-   "days": 43,
-   "lastSeen": "2026-12-17"
+   "days": 44,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/09 重复/残缺推文待主人删除",
    "text": "X 上 11/09 因草稿粘滞和延迟可见，误留 4 条（2 条重复 + 2 条残缺），等主人确认是否删除",
    "since": "2026-11-09",
-   "days": 39,
-   "lastSeen": "2026-12-17"
+   "days": 40,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:X Cloudflare 安全验证阻断后续发帖",
-   "text": "X 例行仍暂停，今日未重试；自 11/13 起第 35 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
+   "text": "X 例行仍暂停，今日未重试；自 11/13 起第 36 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
    "since": "2026-11-13",
-   "days": 35,
-   "lastSeen": "2026-12-17"
+   "days": 36,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:Pinterest 在售商品队列已空，需补生成图钉",
-   "text": "Pinterest 日更今日 10:08 已跑：目标 10 / 实发 0，在库商品队列仍空（盒内 320 条均已在 published_handles，最后一批 11/14 发出）。需主人确认按在售商品生成至少 30 条 product:<handle>:pin<n> 图钉；不要跑 Mac 上的 pinterest_queue_publish.py",
+   "text": "Pinterest 日更今日 10:04 已跑：目标 10 / 实发 0，在库商品队列仍空（盒内 320 条均已在 published_handles，最后一批 11/14 发出）。需主人确认按在售商品生成至少 30 条 product:<handle>:pin<n> 图钉；不要跑 Mac 上的 pinterest_queue_publish.py",
    "since": "2026-11-16",
-   "days": 32,
-   "lastSeen": "2026-12-17"
+   "days": 33,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:Facebook 登录墙阻断发帖",
-   "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起第 31 天。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
+   "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起第 32 天。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
    "since": "2026-11-17",
-   "days": 31,
-   "lastSeen": "2026-12-17"
+   "days": 32,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:Bing Webmaster 周报登录墙，盒内会话已登出，需重新登录",
    "text": "Bing Webmaster 周报为周一任务，今日周四无排程；12/14 周一再次落到登录墙未采集，尚无重新登录的记录。需主人在 box 浏览器登录 Bing Webmaster（管理 ridgebrew.com 的那个 Google 账号）后再说可以重试",
    "since": "2026-12-07",
-   "days": 11,
-   "lastSeen": "2026-12-17"
+   "days": 12,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "生财有术",
    "key": "生财有术:生财 MCP（scys-mcp）未授权，日报五个板块未能拉取",
-   "text": "生财 MCP（scys-mcp）仍 needsAuth、工具数为 0（12/8 起未授权）；今日无 12/17 日报落盘，最后一份为 12/9。需主人重新授权 scys-mcp，连上后回「已重连」，bot 恢复例行并补拉窗口",
+   "text": "生财 MCP（scys-mcp）仍 needsAuth、工具数为 0（12/8 起未授权）；今日无 12/18 日报落盘，最后一份为 12/9。需主人重新授权 scys-mcp，连上后回「已重连」，bot 恢复例行并补拉窗口",
    "since": "2026-12-08",
-   "days": 10,
-   "lastSeen": "2026-12-17"
+   "days": 11,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "新港人",
    "key": "新港人:服务器收稿与信号生成停摆，xingangren.com 返回 522",
-   "text": "服务器收稿与 growth_signals 自 12/12 起未运行，至 12/17 已连续 6 天；仓库最后一次 intake 为 12/11 02:00，drafts/ 积压 18 篇待收稿（12 新稿 + 6 翻新）；xingangren.com 今晚仍返回 522。需主人检查站点/服务器是否宕机",
+   "text": "服务器收稿与 growth_signals 自 12/12 起未运行，至 12/18 已连续 7 天；仓库最后一次 intake 为 12/11 02:00，drafts/ 待收稿增至 21 篇（14 新稿 + 7 翻新）；xingangren.com 今日 08:51 及今晚复查仍返回 522。需主人检查站点/服务器是否宕机",
    "since": "2026-12-12",
-   "days": 6,
-   "lastSeen": "2026-12-17"
+   "days": 7,
+   "lastSeen": "2026-12-18"
   },
   {
    "bot": "shopify",
    "key": "shopify:GEO 已下架链接修正被 manus 回滚，需决定是否让 manus 停止写入",
-   "text": "GEO evolve 今日（约 09:25）仍未发布修改：已下架商品链接仍留在多篇 Journal 的「Gear mentioned」，manus 今日 09:10 又改了 best-enamel-camping-mugs 等文章；12/16 提出的问题仍未见主人答复，已下架链接修正继续暂停。需主人决定是否让 manus 停止往「Gear mentioned」写入已下架商品，或由本循环继续反复修",
+   "text": "GEO evolve 今日（约 09:20）仍未发布修改：已下架商品链接仍在（camping-coffee-gift-sets-2026 的「Gear mentioned」仍列 complete-camping-coffee-kit），已下架链接修正继续暂停，等 12/16 提出的主人决定；Q03 法压壶商品页被其他编辑改写一事也仍待主人决定。需主人决定是否让 manus 停止往「Gear mentioned」写入已下架商品，或由本循环继续反复修",
    "since": "2026-12-16",
-   "days": 2,
-   "lastSeen": "2026-12-17"
+   "days": 3,
+   "lastSeen": "2026-12-18"
   }
  ]
 }
