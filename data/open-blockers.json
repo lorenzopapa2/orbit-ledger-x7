@@ -1,173 +1,165 @@
 {
- "updatedAt": "2026-12-23 22:33:00 CST",
+ "updatedAt": "2026-12-24 22:30:06 CST",
  "items": [
   {
    "bot": "珠海学院",
    "key": "珠海学院:SIS 登录失效已暂停抓取，需主人回复「SIS 好了」后恢复",
    "text": "SIS 仍暂停（主人未回复「SIS 好了」），今日早报状态行列入需主人处理「重新登录 SIS 并回复 SIS 好了」，晚报注明 SIS 仍暂停",
    "since": "2026-09-23",
-   "days": 92,
-   "lastSeen": "2026-12-23"
+   "days": 93,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "珠海学院",
    "key": "珠海学院:学生 Gmail 在 bot 浏览器已登出，需主人重新登录",
    "text": "学生 Gmail 盒内浏览器登录的仍不是学生账号（今日早报检查仍为已登录的个人 Gmail），今日同步均跳过，需主人登录学生账号",
    "since": "2026-10-05",
-   "days": 80,
-   "lastSeen": "2026-12-23"
+   "days": 81,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "珠海学院",
    "key": "珠海学院:学校 Outlook / Moodle 的 Microsoft 登录已失效，需重新登录",
-   "text": "今日早报（08:24 已送达）、午间轮（12:23，静默）、晚报（21:18 已送达）学校 Outlook 与 Moodle 的 Microsoft 登录仍失效，Timeline 未能刷新；需在珠海学院对话里重新登录学校账号后才能继续同步",
+   "text": "今日早报（08:15 已送达）、午间轮（12:21，静默）、晚报（21:15 已送达）学校 Outlook 与 Moodle 的 Microsoft 登录仍失效，Timeline 未能刷新；需在珠海学院对话里重新登录学校账号后才能继续同步",
    "since": "2026-11-16",
-   "days": 38,
-   "lastSeen": "2026-12-23"
+   "days": 39,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "新港人",
    "key": "新港人:知乎禁言约7天（推断10/02前后解除），2答+1专栏草稿未发；等主人回复「知乎恢复」",
-   "text": "知乎熔断／暂停仍在，今日记录仍写知乎熔断／暂停中、未做任何知乎动作；等主人回复「知乎恢复」并核验可发后再开",
+   "text": "知乎暂停仍在，今日记录写知乎暂停中、未做任何知乎动作；等主人回复「知乎恢复」并核验可发后再开",
    "since": "2026-09-26",
-   "days": 89,
-   "lastSeen": "2026-12-23"
+   "days": 90,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "新港人",
    "key": "新港人:YouTube 书单上传卡住：Studio 已登录但 DevTools WebSocket 403，任务标 blocked",
    "text": "YouTube 书单上传仍 blocked，今日不重试（需主人在本机为 Chrome CDP :9231 重开 remote-allow-origins，或改用可桌面操控 Studio 的方式上传书单）",
    "since": "2026-09-23",
-   "days": 92,
-   "lastSeen": "2026-12-23"
+   "days": 93,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "新港人",
    "key": "新港人:小红书每日发布例行仍为停用",
    "text": "小红书每日发布例行仍为停用（今日记录：小红书继续暂停）",
    "since": "2026-09-23",
-   "days": 92,
-   "lastSeen": "2026-12-23"
+   "days": 93,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "Hermes",
    "key": "Hermes:JobsDB Cloudflare 已升级为首页和详情页也被拦截",
-   "text": "今日 12/23 简报已落盘（cron 草稿 09:16，Hermes 上午核活与 enrich）：JobsDB 搜索 API 仍 403（47 次），今日 jobsdb last_seen=0，库内 JobsDB last_seen 最大仍为 2026-11-13；劳工处、web3.career 正常。简报称此为已知卡点，不重试、不重复催办",
+   "text": "今日 12/24 简报已落盘（cron 草稿 09:14，Hermes 上午核活与 enrich）：JobsDB 搜索 API 仍 403（47 次），今日 jobsdb last_seen=0，库内 JobsDB last_seen 最大仍为 2026-11-13；劳工处、web3.career 正常。简报称此为已知卡点，不重试、不重复催办",
    "since": "2026-11-15",
-   "days": 39,
-   "lastSeen": "2026-12-23"
+   "days": 40,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "境外医疗",
    "key": "境外医疗:GSC 自11/12起曝光骤降，Bing 尚未确认接通，需站长排查",
-   "text": "今日日检（09:08–09:15）确认 GSC（sc-domain:cnatrip.com）曝光仍低：12/16 5曝/0点，12/17 4/0，12/18 7/0，12/19 9/0，12/20 16/0，12/21 9/0，12/22 尚未出数（有数 6 日共 50 曝/0 点）；URL Inspection 抽查 3 个已修正页仍未见 11/25 部署后重抓，palace-museum-forbidden-city 报 Rich results FAIL。Bing 仍未接通",
+   "text": "今日日检（09:12–09:15）确认 GSC（sc-domain:cnatrip.com）曝光仍低：12/17 4曝/0点，12/18 7/0，12/19 9/0，12/20 16/0，12/21 9/0，12/22 3/0，12/23 尚未入账（有数 6 日共 48 曝/0 点）；URL Inspection 抽查 li-river-guangxi-zhuang 最后抓取仍为 11/03 且 Rich results FAIL（累计 3 个已索引景点均 FAIL），chengdu-research-base 11/28 已重抓但为 Crawled - currently not indexed，shanghai-museum URL unknown。Bing 仍未确认接通",
    "since": "2026-11-23",
-   "days": 31,
-   "lastSeen": "2026-12-23"
+   "days": 32,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/06 重复推文待主人删除",
    "text": "X 上 10/06 有 1 条重复推文仍未删除，等主人决定是否删掉",
    "since": "2026-10-06",
-   "days": 79,
-   "lastSeen": "2026-12-23"
+   "days": 80,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/22 重复推文待主人删除",
    "text": "X 上 10/22 post2（enamel 杯）误发重复 1 条，等主人确认是否删除",
    "since": "2026-10-22",
-   "days": 63,
-   "lastSeen": "2026-12-23"
+   "days": 64,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/24 重复推文待主人删除",
    "text": "X 上 10/24 post1 因点击延迟被发了两次，重复 1 条等主人确认是否删除",
    "since": "2026-10-24",
-   "days": 61,
-   "lastSeen": "2026-12-23"
+   "days": 62,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 10/30 重复推文待主人删除",
    "text": "X 上 10/30 post1 首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
    "since": "2026-10-30",
-   "days": 55,
-   "lastSeen": "2026-12-23"
+   "days": 56,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/03 重复推文待主人删除",
    "text": "X 上 11/03 post1（皮革营火手套）首次发布未在主页显示、重试后重复 1 条，等主人确认是否删除",
    "since": "2026-11-03",
-   "days": 51,
-   "lastSeen": "2026-12-23"
+   "days": 52,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/05 重复推文待主人删除",
    "text": "X 上 11/05 post4（法压壶教程）因 FB 例行抢占标签页被重复发出 1 条，等主人确认是否删除",
    "since": "2026-11-05",
-   "days": 49,
-   "lastSeen": "2026-12-23"
+   "days": 50,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X 11/09 重复/残缺推文待主人删除",
    "text": "X 上 11/09 因草稿粘滞和延迟可见，误留 4 条（2 条重复 + 2 条残缺），等主人确认是否删除",
    "since": "2026-11-09",
-   "days": 45,
-   "lastSeen": "2026-12-23"
+   "days": 46,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:X Cloudflare 安全验证阻断后续发帖",
-   "text": "X 例行仍暂停，今日未重试；自 11/13 起第 41 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
+   "text": "X 例行仍暂停，今日未重试；自 11/13 起第 42 天。需主人在 box 浏览器以 @ridgebrewcoff 完成 Cloudflare 验证并重新启用例行后再说可以重试",
    "since": "2026-11-13",
-   "days": 41,
-   "lastSeen": "2026-12-23"
+   "days": 42,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:Pinterest 在售商品队列已空，需补生成图钉",
-   "text": "今日 Pinterest 日更（10:07）记录：在售商品队列仍空，目标 10 / 实发 0 / 队列不足（320 个 handle 均已发布，最后一批 11/14 发出）。需主人确认按在售商品生成至少 30 条 product:<handle>:pin<n> 图钉；不要跑 Mac 上的 pinterest_queue_publish.py",
+   "text": "今日 Pinterest 日更（10:10）记录：在售商品队列仍空，目标 10 / 实发 0 / 队列不足（320 个 handle 均已发布）。需主人确认按在售商品生成至少 30 条 product:<handle>:pin<n> 图钉；不要跑 Mac 上的 pinterest_queue_publish.py",
    "since": "2026-11-16",
-   "days": 38,
-   "lastSeen": "2026-12-23"
+   "days": 39,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:Facebook 登录墙阻断发帖",
-   "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起第 37 天。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
+   "text": "Facebook 例行仍暂停，今日未重试；登录墙自 11/17 起第 38 天。需主人在 box 浏览器登录 Ridgebrew 主页后恢复例行并补发积压草稿",
    "since": "2026-11-17",
-   "days": 37,
-   "lastSeen": "2026-12-23"
+   "days": 38,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "shopify",
    "key": "shopify:Bing Webmaster 周报登录墙，盒内会话已登出，需重新登录",
    "text": "Bing Webmaster 周报为周一任务，今日无排程；12/21 周一 10:06 截图仍落到未登录首页，未见主人重新登录记录。需主人在 box 浏览器登录 Bing Webmaster（管理 ridgebrew.com 的那个 Google 账号）后再说可以重试",
    "since": "2026-12-07",
-   "days": 17,
-   "lastSeen": "2026-12-23"
+   "days": 18,
+   "lastSeen": "2026-12-24"
   },
   {
    "bot": "生财有术",
    "key": "生财有术:生财 MCP（scys-mcp）未授权，日报五个板块未能拉取",
-   "text": "生财 MCP（scys-mcp）仍 needsAuth、工具数为 0（12/8 起未授权）；今日无 12/23 日报落盘，最后一份为 12/9。需主人重新授权 scys-mcp，连上后回「已重连」，bot 恢复例行并补拉窗口",
+   "text": "生财 MCP（scys-mcp）仍 needsAuth、工具数为 0（12/8 起未授权）；今日无 12/24 日报落盘，最后一份为 12/9。需主人重新授权 scys-mcp，连上后回「已重连」，bot 恢复例行并补拉窗口",
    "since": "2026-12-08",
-   "days": 16,
-   "lastSeen": "2026-12-23"
-  },
-  {
-   "bot": "新港人",
-   "key": "新港人:服务器收稿与信号生成停摆，xingangren.com 返回 522",
-   "text": "服务器收稿与 growth_signals 自 12/12 起未运行，growth_signals 仍停在 2026-12-11（已停更 12 天）；今日产出后 drafts/ 待收稿增至 37 篇（25 新稿 + 12 翻新），11:06 本地写手因积压跳过；今日内容记录称 xingangren.com 仍返回 522，但今晚 22:30 左右复查已返回 200（首页正常）。需主人检查服务器收稿是否恢复",
-   "since": "2026-12-12",
-   "days": 12,
-   "lastSeen": "2026-12-23"
+   "days": 17,
+   "lastSeen": "2026-12-24"
   }
  ]
 }
