@@ -44,7 +44,7 @@
     {
      "name": "生财多板块日报",
      "schedule": "每天 9:21",
-     "paused": false
+     "paused": true
     }
    ]
   },
